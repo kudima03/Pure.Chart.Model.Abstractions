@@ -11,4 +11,6 @@ public interface IChartSeries
     public IString YAxisSource { get; }
 
     public IString LineType { get; }
+
+    public IString Color { get; }
 }
